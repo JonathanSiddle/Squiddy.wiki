@@ -8,9 +8,14 @@ To generate your key go to (or type) into your browser, you will need to login t
 
 Your key will be shown on this page.
 
+[[https://github.com/JonathanSiddle/Squiddy.wiki.git/images/APIKey.png|alt=apikey]]
 
 ## Where is my AccountID
 
 Navigate to [https://octopus.energy/dashboard/](https://octopus.energy/dashboard/) (alternatively, manually navigate to the Octopus Energy website and login to your account). 
 
 Once you have logged in, the account number should be viewable on the dashboard page under your name, alternatively, it can also be found in the URL of the website 
+
+[[https://github.com/JonathanSiddle/Squiddy.wiki.git/images/accountID1.png|alt=accountID1]]
+
+[[https://github.com/JonathanSiddle/Squiddy.wiki.git/images/accountID2.png|alt=accountID2]]
