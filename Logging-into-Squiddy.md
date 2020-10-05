@@ -8,7 +8,7 @@ To generate your key go to (or type) into your browser, you will need to login t
 
 Your key will be shown on this page.
 
-[[https://github.com/JonathanSiddle/Squiddy.wiki.git/images/APIKey.png|alt=apikey]]
+![apikey](images/APIIKey.png)
 
 ## Where is my AccountID
 
