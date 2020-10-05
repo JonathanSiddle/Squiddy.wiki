@@ -16,6 +16,6 @@ Navigate to [https://octopus.energy/dashboard/](https://octopus.energy/dashboard
 
 Once you have logged in, the account number should be viewable on the dashboard page under your name, alternatively, it can also be found in the URL of the website 
 
-[[https://github.com/JonathanSiddle/Squiddy.wiki.git/images/accountID1.png|alt=accountID1]]
+![accountID1](images/accountID1.png)
 
-[[https://github.com/JonathanSiddle/Squiddy.wiki.git/images/accountID2.png|alt=accountID2]]
+![accountID2](images/accountID2.png)
